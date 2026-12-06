@@ -16,7 +16,7 @@ dev = [
     "ruff>=0.17.6",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
-    "types-tqdm>=4.70.0.20261122",
+    "types-tqdm>=4.70.0.20261201",
 ]
 
 [project.scripts]
