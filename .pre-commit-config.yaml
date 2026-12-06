@@ -26,4 +26,4 @@ repos:
       hooks:
           - id: mypy
             additional_dependencies:
-                ["types-requests", "types-tqdm>=4.70.0.20261122", "numpy>=2.5.5", "pytest"]
+                ["types-requests", "types-tqdm>=4.70.0.20261201", "numpy>=2.5.5", "pytest"]
