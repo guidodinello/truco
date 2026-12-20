@@ -15,15 +15,15 @@ repos:
             args: [--assume-in-merge]
 
     - repo: https://github.com/astral-sh/ruff-pre-commit
-      rev: v0.17.6
+      rev: v0.17.7
       hooks:
           - id: ruff
             args: [--fix]
           - id: ruff-format
 
     - repo: https://github.com/pre-commit/mirrors-mypy
-      rev: v2.4.1
+      rev: v2.5.0
       hooks:
           - id: mypy
             additional_dependencies:
-                ["types-requests", "types-tqdm>=4.70.0.20261204", "numpy>=2.5.5", "pytest"]
+                ["types-requests", "types-tqdm>=4.70.0.20261217", "numpy>=2.5.5", "pytest"]
