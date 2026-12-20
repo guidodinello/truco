@@ -7,16 +7,16 @@ requires-python = ">=3.13"
 dependencies = [
     "numpy>=2.5.5",
     "matplotlib>=3.11.2",
-    "tqdm>=4.70.1",
+    "tqdm>=4.70.2",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pre-commit>=4.7.0",
-    "ruff>=0.17.6",
-    "mypy>=2.4.1",
+    "ruff>=0.17.7",
+    "mypy>=2.5.0",
     "pytest>=9.2.0",
-    "types-tqdm>=4.70.0.20261204",
+    "types-tqdm>=4.70.0.20261217",
 ]
 
 [project.scripts]
